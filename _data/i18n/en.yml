@@ -215,7 +215,7 @@ courses:
     text: "An introduction to what AI can do today, where it is going over the next decade, and how to start contributing to a better future."
     credential: "https://bluedot.org/certification?id=recDDd02gVt513Rcc"
   - title: "AI×Animals Fellowship"
-    org: "Sentient Futures, in progress, ends December 2026"
+    org: "Sentient Futures, December 2026"
     text: "An 8-week fellowship on how current and emerging AI technologies affect animals."
   - title: "Fundamentals of Agents (Agents Course, Unit 1)"
     org: "Hugging Face, September 2026"
