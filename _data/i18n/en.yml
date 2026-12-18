@@ -217,6 +217,7 @@ courses:
   - title: "AI×Animals Fellowship"
     org: "Sentient Futures, December 2026"
     text: "An 8-week fellowship on how current and emerging AI technologies affect animals."
+    credential: "https://www.sentientfutures.ai/certificate/recNtqDWtI4Js5xea/"
   - title: "Fundamentals of Agents (Agents Course, Unit 1)"
     org: "Hugging Face, September 2026"
     text: "Unit 1 of the Hugging Face Agents Course: what AI agents are, how large language models work as their brain, how agents use tools to act on their environment, and the think, act and observe cycle."
