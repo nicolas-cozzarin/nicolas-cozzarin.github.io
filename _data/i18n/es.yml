@@ -40,6 +40,17 @@ about:
   - "Además de mi trabajo profesional, he participado activamente como voluntario en causas de bienestar y derechos animales, y actualmente estoy explorando el impacto potencial de la inteligencia artificial en la situación de los animales, un tema crucial que sigue siendo poco discutido. Esto incluye analizar el uso actual y potencial de la IA en la ganadería industrial y, por el contrario, en la reducción del sufrimiento de los animales silvestres, así como la manera en que reducir las actitudes especistas en los sistemas de IA de vanguardia puede tener un impacto en el presente y en el futuro. Finalmente, considero de qué manera las herramientas de IA podrían potenciar nuestros esfuerzos de activismo por los animales."
 
 work:
+  - title: "Los no humanos en los documentos de seguridad de la IA"
+    context: "Proyecto de investigación, diciembre de 2026"
+    text: "Una revisión de 45 documentos públicos de ocho empresas de IA (Amazon, Anthropic, Google DeepMind, Microsoft, Mistral, OpenAI, xAI y Meta). Cada documento recibe un nivel de 0 a 4 en bienestar animal, bienestar de los modelos, medio ambiente y procesos democráticos, con la cita exacta y un enlace a la fuente."
+    result: "Ninguna de las siete empresas que firmaron el Código de buenas prácticas europeo menciona el bienestar animal en sus documentos de riesgo. Cuatro hablan de los animales solo en sus políticas de uso o especificaciones de modelo."
+    stack: "Python, PyMuPDF, pandas, modelo local de pesos abiertos (Ollama), HTML, JavaScript"
+    note: "Una sola persona dio todos los niveles. La rúbrica, las decisiones, el código y los datos son públicos."
+    links:
+      - label: "Leer el artículo"
+        url: "/2026/12/31/lo-que-escriben-las-empresas-de-ia-sobre-los-animales.html"
+      - label: "Ver el sitio (en inglés)"
+        url: "https://nicolas-cozzarin.github.io/nonhumans-in-ai-safety-documents/"
   - title: "Controles del Reglamento europeo de IA en el pipeline de despliegue"
     context: "Trabajo final de grado, Universidad Empresarial Siglo 21, 2026"
     text: "Un validador pensado para correr como una etapa de un pipeline de GitLab CI. En cada versión nueva de un modelo de crédito, mide si el modelo aprueba a hombres y mujeres en tasas distintas y verifica cinco controles del Reglamento europeo de IA. Si alguno falla, el despliegue se frena y el reporte indica la regla y el artículo."

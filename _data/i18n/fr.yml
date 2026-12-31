@@ -40,6 +40,17 @@ about:
   - "En parallèle de mon parcours professionnel, je me suis beaucoup investi dans le bénévolat pour le bien-être et les droits des animaux, et j'explore aujourd'hui l'impact potentiel de l'intelligence artificielle sur la situation des animaux, un sujet crucial qui reste largement absent du débat. Cela inclut l'examen de l'utilisation actuelle et potentielle de l'IA dans les élevages industriels et, à l'inverse, dans la réduction de la souffrance des animaux sauvages, ainsi que la manière dont la réduction des attitudes spécistes dans les systèmes d'IA de pointe peut avoir un impact présent et futur. Enfin, je m'intéresse à la façon dont les outils d'IA pourraient renforcer nos actions de plaidoyer pour les animaux."
 
 work:
+  - title: "Les non-humains dans les documents de sécurité de l'IA"
+    context: "Projet de recherche, décembre 2026"
+    text: "Une revue de 45 documents publics de huit entreprises d'IA (Amazon, Anthropic, Google DeepMind, Microsoft, Mistral, OpenAI, xAI et Meta). Chaque document reçoit un niveau de 0 à 4 pour le bien-être animal, le bien-être des modèles, l'environnement et les processus démocratiques, avec la citation exacte et un lien vers la source."
+    result: "Aucune des sept entreprises signataires du code de bonnes pratiques européen ne mentionne le bien-être animal dans ses documents sur les risques. Quatre parlent des animaux seulement dans leurs politiques d'utilisation ou leurs spécifications de modèle."
+    stack: "Python, PyMuPDF, pandas, modèle local à poids ouverts (Ollama), HTML, JavaScript"
+    note: "Une seule personne a donné tous les niveaux. La grille, les décisions, le code et les données sont publics."
+    links:
+      - label: "Lire l'article"
+        url: "/2026/12/31/ce-que-les-entreprises-d-ia-ecrivent-sur-les-animaux.html"
+      - label: "Voir le site (en anglais)"
+        url: "https://nicolas-cozzarin.github.io/nonhumans-in-ai-safety-documents/"
   - title: "Contrôles du Règlement européen sur l'IA dans le pipeline de déploiement"
     context: "Projet de fin d'études, Universidad Empresarial Siglo 21, 2026"
     text: "Un validateur conçu pour tourner comme une étape d'un pipeline GitLab CI. Pour chaque nouvelle version d'un modèle de crédit, il mesure si le modèle accepte les hommes et les femmes à des taux différents et vérifie cinq contrôles du Règlement européen sur l'IA. Si l'un échoue, le déploiement est bloqué et le rapport indique la règle et l'article."
