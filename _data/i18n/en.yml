@@ -40,6 +40,17 @@ about:
   - "Alongside my professional work, I have volunteered extensively in animal welfare and animal rights, and I am now exploring the potential impact of artificial intelligence on the situation of animals, a crucial topic that remains largely undiscussed. This includes examining the present and potential use of AI in factory farming and, conversely, in reducing wild animal suffering, as well as how reducing speciesist attitudes in frontier AI systems could shape outcomes for animals now and in the future. Finally, I consider how AI tools could help boost our efforts in animal advocacy."
 
 work:
+  - title: "Non-humans in AI safety documents"
+    context: "Research project, December 2026"
+    text: "A review of 45 public documents from eight AI companies (Amazon, Anthropic, Google DeepMind, Microsoft, Mistral, OpenAI, xAI and Meta). Each document gets a level from 0 to 4 for animal welfare, model welfare, environment and democratic processes, with the exact quote and a link to the source."
+    result: "None of the seven companies that signed the EU Code of Practice mentions animal welfare in its risk documents. Four mention animals only in their usage policies or model specs."
+    stack: "Python, PyMuPDF, pandas, local open-weight model (Ollama), HTML, JavaScript"
+    note: "One person gave every level. The rubric, decisions, code and data are public."
+    links:
+      - label: "Read the write-up"
+        url: "/2026/12/31/what-ai-companies-write-about-animals.html"
+      - label: "See the site"
+        url: "https://nicolas-cozzarin.github.io/nonhumans-in-ai-safety-documents/"
   - title: "EU AI Act checks in the deployment pipeline"
     context: "Final project, Universidad Empresarial Siglo 21, 2026"
     text: "A validator built to run as a step of a GitLab CI pipeline. For each new version of a credit model, it measures whether the model approves men and women at different rates and checks five controls of the EU AI Act. If one fails, the deployment is blocked and the report gives the rule and the article."
